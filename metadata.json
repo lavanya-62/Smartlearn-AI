@@ -1,0 +1,5 @@
+{
+  "name": "SmartLearn AI",
+  "description": "AI-powered learning assistant for students, providing personalized notes, quizzes, and regional language support.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
